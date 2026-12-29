@@ -7,7 +7,7 @@ spec:
   project: default
   source:
     repoURL: https://github.com/0psGhost/argocd-demos.git 
-    path: app_of_apps/apps
+    path: declarative_approach/online_shop
     targetRevision: main
   destination:
     server: https://kubernetes.default.svc
